@@ -1,0 +1,1338 @@
+[
+  {
+    "name": "White Scar",
+    "paintType": "Spray"
+  },
+  {
+    "name": "Hexwraith Flame",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Magmadroth Flame",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Baal Red",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Doomfire Magenta",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Stormfiend",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Celestium Blue",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Asurmen Blue",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Pylar Glacier",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Frostheart",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Briar Queen Chill",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Imperial Fist",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Bad Moon Yellow",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Ironjawz Yellow",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Striking Scorpion Green",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Karandras Green",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Gutrippa Flesh",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Aeldari Emerald",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Mantis Warriors Green",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Ratling Grime",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Black Legion",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Garaghak's Sewer",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Fuegan Orange",
+    "paintType": "Shade"
+  },
+  {
+    "name": "Coelia Greenshade",
+    "paintType": "Shade"
+  },
+  {
+    "name": "Druchii Violet",
+    "paintType": "Shade"
+  },
+  {
+    "name": "Casandora Yellow",
+    "paintType": "Shade"
+  },
+  {
+    "name": "Carroburg Crimson",
+    "paintType": "Shade"
+  },
+  {
+    "name": "Seraphim Sepia",
+    "paintType": "Shade"
+  },
+  {
+    "name": "Drakenhof Nightshade",
+    "paintType": "Shade"
+  },
+  {
+    "name": "Athonian Camoshade",
+    "paintType": "Shade"
+  },
+  {
+    "name": "Biel-Tan Green",
+    "paintType": "Shade"
+  },
+  {
+    "name": "Agrax Earthshade",
+    "paintType": "Shade"
+  },
+  {
+    "name": "Reikland Fleshshade",
+    "paintType": "Shade"
+  },
+  {
+    "name": "Nuln Oil",
+    "paintType": "Shade"
+  },
+  {
+    "name": "Soulblight Grey",
+    "paintType": "Shade"
+  },
+  {
+    "name": "Berserker Bloodshade",
+    "paintType": "Shade"
+  },
+  {
+    "name": "Tyran Blue",
+    "paintType": "Shade"
+  },
+  {
+    "name": "Mortarion Grime",
+    "paintType": "Shade"
+  },
+  {
+    "name": "Targor Rageshade",
+    "paintType": "Shade"
+  },
+  {
+    "name": "Poxwalker",
+    "paintType": "Shade"
+  },
+  {
+    "name": "Kroak Green",
+    "paintType": "Shade"
+  },
+  {
+    "name": "Thondia Brown",
+    "paintType": "Base"
+  },
+  {
+    "name": "Orruk Flesh",
+    "paintType": "Base"
+  },
+  {
+    "name": "Zandri Dust",
+    "paintType": "Spray"
+  },
+  {
+    "name": "Retributor Armour",
+    "paintType": "Spray"
+  },
+  {
+    "name": "Munitorum Varnish",
+    "paintType": "Spray"
+  },
+  {
+    "name": "Mephiston Red",
+    "paintType": "Spray"
+  },
+  {
+    "name": "Mechanicus Standard Grey",
+    "paintType": "Spray"
+  },
+  {
+    "name": "Leadbelcher",
+    "paintType": "Spray"
+  },
+  {
+    "name": "Wraithbone",
+    "paintType": "Spray"
+  },
+  {
+    "name": "Grey Seer",
+    "paintType": "Spray"
+  },
+  {
+    "name": "Death Guard Green",
+    "paintType": "Spray"
+  },
+  {
+    "name": "Chaos Black",
+    "paintType": "Spray"
+  },
+  {
+    "name": "Tesseract Glow",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Canoptek Alloy",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Runelord Brass",
+    "paintType": "Base"
+  },
+  {
+    "name": "Hoeth Blue",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Wrack White",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Underhive Ash",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Terminatus Stone",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Stormfang",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Praxeti White",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Niblet Green",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Necron Compound",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Lucius Lilac",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Imrik Blue",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Golgfag Brown",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Golden Griffon",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Etherium Blue",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Eldar Flesh",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Dawnstone",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Astorath Red",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Blood For The Blood God",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Balthasar Gold",
+    "paintType": "Base"
+  },
+  {
+    "name": "Waystone Green",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Typhus Corrosion",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Nurgles Rot",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Spiritstone Red",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Soulstone Blue",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Zamesi Desert",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Wild Rider Red",
+    "paintType": "Layer"
+  },
+  {
+    "name": "White Scar",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Wazdakka Red",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Warpstone Glow",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Warpfiend Grey",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Warboss Green",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Ushabti Bone",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Ungor Flesh",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Ulthuan Grey",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Troll Slayer Orange",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Tallarn Sand",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Sycorax Bronze",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Sybarite Green",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Straken Green",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Stormvermin Fur",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Stormhost Silver",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Squig Orange",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Sotek Green",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Slaanesh Grey",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Skullcrusher Brass",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Skrag Brown",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Skavenblight Dinge",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Skarsnik Green",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Screaming Skull",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Russ Grey",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Runefang Steel",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Pink Horror",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Pallid Wych Flesh",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Ogryn Camo",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Nurgling Green",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Moot Green",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Lothern Blue",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Loren Forest",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Liberator Gold",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Kislev Flesh",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Kabalite Green",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Ironbreaker",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Hoeth Blue",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Gorthor Brown",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Genestealer Purple",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Hashut Copper",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Fire Dragon Bright",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Fenrisian Grey",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Evil Sunz Scarlet",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Eshin Grey",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Emperor's Children",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Elysian Green",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Deepkin Flesh",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Deathclaw Brown",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Dawnstone",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Calgar Blue",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Cadian Fleshtone",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Bestigor Flesh",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Balor Brown",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Auric Armour Gold",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Altdorf Guard Blue",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Alaitoc Blue",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Ahriman Blue",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Administratum Grey",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Fulgurite Copper",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Flayed One Flesh",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Zandri Dust",
+    "paintType": "Base"
+  },
+  {
+    "name": "XV-88",
+    "paintType": "Base"
+  },
+  {
+    "name": "Warplock Bronze",
+    "paintType": "Base"
+  },
+  {
+    "name": "Waaagh! Flesh",
+    "paintType": "Base"
+  },
+  {
+    "name": "Thousand Sons Blue",
+    "paintType": "Base"
+  },
+  {
+    "name": "The Fang",
+    "paintType": "Base"
+  },
+  {
+    "name": "Steel Legion Drab",
+    "paintType": "Base"
+  },
+  {
+    "name": "Screaming Bell",
+    "paintType": "Base"
+  },
+  {
+    "name": "Screamer Pink",
+    "paintType": "Base"
+  },
+  {
+    "name": "Rhinox Hide",
+    "paintType": "Base"
+  },
+  {
+    "name": "Retributor Armour",
+    "paintType": "Base"
+  },
+  {
+    "name": "Ratskin Flesh",
+    "paintType": "Base"
+  },
+  {
+    "name": "Rakarth Flesh",
+    "paintType": "Base"
+  },
+  {
+    "name": "Mephiston Red",
+    "paintType": "Base"
+  },
+  {
+    "name": "Mechanicus Standard Grey",
+    "paintType": "Base"
+  },
+  {
+    "name": "Macragge Blue",
+    "paintType": "Base"
+  },
+  {
+    "name": "Leadbelcher",
+    "paintType": "Base"
+  },
+  {
+    "name": "Khorne Red",
+    "paintType": "Base"
+  },
+  {
+    "name": "Kantor Blue",
+    "paintType": "Base"
+  },
+  {
+    "name": "Jokaero Orange",
+    "paintType": "Base"
+  },
+  {
+    "name": "Ionrach Skin",
+    "paintType": "Base"
+  },
+  {
+    "name": "Incubi Darkness",
+    "paintType": "Base"
+  },
+  {
+    "name": "Dryad Bark",
+    "paintType": "Base"
+  },
+  {
+    "name": "Deathworld Forest",
+    "paintType": "Base"
+  },
+  {
+    "name": "Daemonette Hide",
+    "paintType": "Base"
+  },
+  {
+    "name": "Celestra Grey",
+    "paintType": "Base"
+  },
+  {
+    "name": "Castellan Green",
+    "paintType": "Base"
+  },
+  {
+    "name": "Caliban Green",
+    "paintType": "Base"
+  },
+  {
+    "name": "Caledor Sky",
+    "paintType": "Base"
+  },
+  {
+    "name": "Averland Sunset",
+    "paintType": "Base"
+  },
+  {
+    "name": "Abaddon Black",
+    "paintType": "Base"
+  },
+  {
+    "name": "Macragge Blue",
+    "paintType": "Air"
+  },
+  {
+    "name": "Terradon Turquoise",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Plaguebearer Flesh",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Warp Lightning",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Black Templar",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Space Wolves Grey",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Gryph-Charger Grey",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Darkoath Flesh",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Guilliman Flesh",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Fyreslayer Flesh",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Cygor Brown",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Gore-Grunta Fur",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Snakebite Leather",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Skeleton Horde",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Nazdreg Yellow",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Dark Angels Green",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Ultramarines Blue",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Magos Purple",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Shyish Purple",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Volupus Pink",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Flesh Tearers Red",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Blood Angels Red",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Iyanden Yellow",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Thallax Gold",
+    "paintType": "Air"
+  },
+  {
+    "name": "Grey Knights Steel",
+    "paintType": "Air"
+  },
+  {
+    "name": "Valdor Gold",
+    "paintType": "Air"
+  },
+  {
+    "name": "Phalanx Yellow",
+    "paintType": "Air"
+  },
+  {
+    "name": "Corvus Black",
+    "paintType": "Air"
+  },
+  {
+    "name": "Night Lords Blue",
+    "paintType": "Air"
+  },
+  {
+    "name": "Eidolon Purple Clear",
+    "paintType": "Air"
+  },
+  {
+    "name": "Calth Blue Clear",
+    "paintType": "Air"
+  },
+  {
+    "name": "Fenrisian Grey",
+    "paintType": "Air"
+  },
+  {
+    "name": "White Scar",
+    "paintType": "Air"
+  },
+  {
+    "name": "Ulthuan Grey",
+    "paintType": "Air"
+  },
+  {
+    "name": "Administratum Grey",
+    "paintType": "Air"
+  },
+  {
+    "name": "Dawnstone",
+    "paintType": "Air"
+  },
+  {
+    "name": "Kislev Flesh",
+    "paintType": "Air"
+  },
+  {
+    "name": "Tallarn Sand",
+    "paintType": "Air"
+  },
+  {
+    "name": "Ogryn Camo",
+    "paintType": "Air"
+  },
+  {
+    "name": "Elysian Green",
+    "paintType": "Air"
+  },
+  {
+    "name": "Moot Green",
+    "paintType": "Air"
+  },
+  {
+    "name": "Temple Guard Blue",
+    "paintType": "Air"
+  },
+  {
+    "name": "Lothern Blue",
+    "paintType": "Air"
+  },
+  {
+    "name": "Evil Sunz Scarlet",
+    "paintType": "Air"
+  },
+  {
+    "name": "Troll Slayer Orange",
+    "paintType": "Air"
+  },
+  {
+    "name": "Flash Gitz Yellow",
+    "paintType": "Air"
+  },
+  {
+    "name": "The Fang",
+    "paintType": "Air"
+  },
+  {
+    "name": "Balthasar Gold",
+    "paintType": "Air"
+  },
+  {
+    "name": "Leadbelcher",
+    "paintType": "Air"
+  },
+  {
+    "name": "Abaddon Black",
+    "paintType": "Air"
+  },
+  {
+    "name": "Mechanicus Standard Grey",
+    "paintType": "Air"
+  },
+  {
+    "name": "Mournfang Brown",
+    "paintType": "Air"
+  },
+  {
+    "name": "Zandri Dust",
+    "paintType": "Air"
+  },
+  {
+    "name": "Deathworld Forest",
+    "paintType": "Air"
+  },
+  {
+    "name": "Caliban Green",
+    "paintType": "Air"
+  },
+  {
+    "name": "Kantor Blue",
+    "paintType": "Air"
+  },
+  {
+    "name": "Mephiston Red",
+    "paintType": "Air"
+  },
+  {
+    "name": "Averland Sunset",
+    "paintType": "Air"
+  },
+  {
+    "name": "Stormshield",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Contrast Medium",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Lahmian Medium",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Valhallan Blizzard",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Astrogranite",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Armageddon Dust",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Stirland Mud",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Martian Ironearth",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Agrellan Earth",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Mordant Earth",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Knight-Questor Flesh",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Word Bearers Red",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Vulkan Green",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Castellax Bronze",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Phalanx Yellow",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Kakophoni Purple",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Lugganath Orange",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Blue Horror",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Dechala Lilac",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Fulgrim Pink",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Dorn Yellow",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Gauss Blaster Green",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Grey Seer",
+    "paintType": "Base"
+  },
+  {
+    "name": "Wraithbone",
+    "paintType": "Base"
+  },
+  {
+    "name": "Corax White",
+    "paintType": "Base"
+  },
+  {
+    "name": "Morghast Bone",
+    "paintType": "Base"
+  },
+  {
+    "name": "Catachan Flesh",
+    "paintType": "Base"
+  },
+  {
+    "name": "Barak-Nar Burgundy",
+    "paintType": "Base"
+  },
+  {
+    "name": "Iron Warriors",
+    "paintType": "Base"
+  },
+  {
+    "name": "Grey Knights Steel",
+    "paintType": "Base"
+  },
+  {
+    "name": "Iron Hands Steel",
+    "paintType": "Base"
+  },
+  {
+    "name": "Lupercal Green",
+    "paintType": "Base"
+  },
+  {
+    "name": "Corvus Black",
+    "paintType": "Base"
+  },
+  {
+    "name": "Nocturne Green",
+    "paintType": "Base"
+  },
+  {
+    "name": "Gal Vorbak Red",
+    "paintType": "Base"
+  },
+  {
+    "name": "Phoenician Purple",
+    "paintType": "Base"
+  },
+  {
+    "name": "Nighthaunt Gloom",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Dreadful Visage",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Sigvald Burgundy",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Luxion Purple",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Leviathan Purple",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Kroxigor Scales",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Hobgrot Hide",
+    "paintType": "Base"
+  },
+  {
+    "name": "Macragge Blue",
+    "paintType": "Spray"
+  },
+  {
+    "name": "Tyrant Skull",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Sylvaneth Bark",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Skink Blue",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Sigmarite",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Ryza Rust",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Nurgling Green",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Longbeard Grey",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Hexos Palesun",
+    "paintType": "Dry"
+  },
+  {
+    "name": "Ardcoat",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Death Guard Green",
+    "paintType": "Base"
+  },
+  {
+    "name": "Nihilakh Oxide",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Yriel Yellow",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Xereus Purple",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Tuskgor Fur",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Thunderhawk Blue",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Temple Guard Blue",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Teclis Blue",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Tau Light Ochre",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Karak Stone",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Gehenna's Gold",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Flash Gitz Yellow",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Doombull Brown",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Dark Reaper",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Brass Scorpion",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Baneblade Brown",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Stegadon Scale Green",
+    "paintType": "Base"
+  },
+  {
+    "name": "Naggaroth Night",
+    "paintType": "Base"
+  },
+  {
+    "name": "Mournfang Brown",
+    "paintType": "Base"
+  },
+  {
+    "name": "Bugman's Glow",
+    "paintType": "Base"
+  },
+  {
+    "name": "Aethermatic Blue",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Talassar Blue",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Basilicanum Grey",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Apothecary White",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Wyldwood",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Aggaros Dunes",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Militarum Green",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Creed Camo",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Ork Flesh",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Akhelian Green",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Leviadon Blue",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Gryph-Hound Orange",
+    "paintType": "Contrast"
+  },
+  {
+    "name": "Typhon Ash",
+    "paintType": "Air"
+  },
+  {
+    "name": "Phoenician Purple",
+    "paintType": "Air"
+  },
+  {
+    "name": "Mortarion Green Clear",
+    "paintType": "Air"
+  },
+  {
+    "name": "Angron Red Clear",
+    "paintType": "Air"
+  },
+  {
+    "name": "Russ Grey",
+    "paintType": "Air"
+  },
+  {
+    "name": "Runefang Steel",
+    "paintType": "Air"
+  },
+  {
+    "name": "Baneblade Brown",
+    "paintType": "Air"
+  },
+  {
+    "name": "Air Caste Thinner",
+    "paintType": "Air"
+  },
+  {
+    "name": "Ushabti Bone",
+    "paintType": "Air"
+  },
+  {
+    "name": "Castellan Green",
+    "paintType": "Air"
+  },
+  {
+    "name": "Khorne Red",
+    "paintType": "Air"
+  },
+  {
+    "name": "Martian Ironcrust",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Agrellan Badland",
+    "paintType": "Technical"
+  },
+  {
+    "name": "Bloodreaver Flesh",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Sons of Horus Green",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Krieg Khaki",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Baharroth Blue",
+    "paintType": "Layer"
+  },
+  {
+    "name": "Night Lords Blue",
+    "paintType": "Base"
+  },
+  {
+    "name": "Death Korps Drab",
+    "paintType": "Base"
+  }
+]
